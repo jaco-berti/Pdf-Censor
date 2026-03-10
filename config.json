@@ -1,0 +1,11 @@
+{
+    "exportFormat": ".jpg",
+    "exportToPdf": true,
+    "convertedDPI": 250,
+    "blacklist": [
+        {
+            "text": "crittografia",
+            "included": false
+        }
+    ]
+}
